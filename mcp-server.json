@@ -1,0 +1,13 @@
+
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "bash",
+      "args": [
+        "-lc",
+        "npx -y @modelcontextprotocol/server-filesystem \"C:/Users/Omprakash/Documents/Puspita/spring-ai\""
+      ]
+    }
+
+  }
+}

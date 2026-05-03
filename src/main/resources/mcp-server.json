@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:/Users/Omprakash/Documents/Puspita/spring-ai",
+        "C:/Users/Omprakash/Downloads"
+      ]
+    },
+    "zomato-mcp": {
+      "command": "mcp-remote",
+      "args": [
+        "https://mcp-server.zomato.com/mcp"
+      ]
+    }
+  }
+}
