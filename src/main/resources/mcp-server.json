@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "filesystem": {
-      "command": "npx",
+      "command": "C:/Program Files/nodejs/npx.cmd",
       "args": [
         "-y",
         "@modelcontextprotocol/server-filesystem",
@@ -9,9 +9,12 @@
         "C:/Users/Omprakash/Downloads"
       ]
     },
+
     "zomato-mcp": {
-      "command": "mcp-remote",
+      "command": "C:/Program Files/nodejs/npx.cmd",
       "args": [
+        "-y",
+        "mcp-remote",
         "https://mcp-server.zomato.com/mcp"
       ]
     }

@@ -6,8 +6,11 @@ spring:
     openai:
       api-key: ${OPEN_API_KEY}
 
-      mcp:
-        client:
-          enabled: true
-          stdio:
-            servers-configuration : 'classpath:mcp-server.json'
+    mcp:
+      client:
+        enabled: true
+        stdio:
+          servers-configuration: classpath:mcp-server.json
+
+server:
+  port: 9393

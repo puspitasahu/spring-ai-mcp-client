@@ -20,6 +20,7 @@ public class MCPClientController {
                 .build();
     }
 
+
     @GetMapping("/send")
     public String sendMessageToMCPServer(@RequestParam String message){
         String response = chatClient.prompt(message).call().content();
