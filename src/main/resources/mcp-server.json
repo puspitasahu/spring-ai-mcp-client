@@ -1,8 +1,10 @@
 {
   "mcpServers": {
     "filesystem": {
-      "command": "C:/Program Files/nodejs/npx.cmd",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@modelcontextprotocol/server-filesystem",
         "C:/Users/Omprakash/Documents/Puspita/spring-ai",
@@ -11,12 +13,25 @@
     },
 
     "zomato-mcp": {
-      "command": "C:/Program Files/nodejs/npx.cmd",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "mcp-remote",
         "https://mcp-server.zomato.com/mcp"
       ]
+    },
+
+    "ai-support-mcp": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "C:/Users/Omprakash/Documents/Puspita/DevopsForzdeveloper/tool-modelling-database/target/ai-support-mcp.jar"
+      ],
+      "env": {
+        "SPRING_MAIN_BANNER_MODE": "off"
+      }
     }
   }
 }

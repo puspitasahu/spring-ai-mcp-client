@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 
 @RestController
-@RequestMapping("/api")
+@RequestMapping("/mcp-client")
 public class MCPClientController {
     private final ChatClient chatClient;
 
